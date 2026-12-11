@@ -115,8 +115,9 @@ date,series_id,indicator,category,unit,value,monthly_change,year_over_year_chang
 2026-06-01,CES0500000003,Average Hourly Earnings,Earnings,Dollars per hour,37.59,0.10000000000000142,1.230000000000004,0.26673779674579734,3.3828382838283932
 2026-07-01,CES0500000003,Average Hourly Earnings,Earnings,Dollars per hour,37.64,0.04999999999999716,1.1700000000000017,0.1330140994945328,3.208116259939686
 2026-08-01,CES0500000003,Average Hourly Earnings,Earnings,Dollars per hour,37.76,0.11999999999999744,1.1400000000000006,0.31880977683313994,3.1130529765155623
-2026-09-01,CES0500000003,Average Hourly Earnings,Earnings,Dollars per hour,37.86,0.10000000000000142,1.1599999999999966,0.26483050847458944,3.1607629427792716
-2026-10-01,CES0500000003,Average Hourly Earnings,Earnings,Dollars per hour,38.0,0.14000000000000057,1.1499999999999986,0.3697834125726329,3.1207598371777445
+2026-09-01,CES0500000003,Average Hourly Earnings,Earnings,Dollars per hour,37.88,0.12000000000000455,1.1799999999999997,0.31779661016950733,3.215258855585823
+2026-10-01,CES0500000003,Average Hourly Earnings,Earnings,Dollars per hour,38.02,0.14000000000000057,1.1700000000000017,0.36958817317847004,3.1750339213025836
+2026-11-01,CES0500000003,Average Hourly Earnings,Earnings,Dollars per hour,38.1,0.0799999999999983,1.1000000000000014,0.2104155707522315,2.972972972972987
 2017-01-01,CES0500000002,Average Weekly Hours,Hours,Hours,34.4,,,,
 2017-02-01,CES0500000002,Average Weekly Hours,Hours,Hours,34.3,-0.10000000000000142,,-0.29069767441860517,
 2017-03-01,CES0500000002,Average Weekly Hours,Hours,Hours,34.3,0.0,,0.0,
@@ -235,6 +236,7 @@ date,series_id,indicator,category,unit,value,monthly_change,year_over_year_chang
 2026-08-01,CES0500000002,Average Weekly Hours,Hours,Hours,34.4,0.10000000000000142,0.19999999999999574,0.291545189504383,0.5847953216374213
 2026-09-01,CES0500000002,Average Weekly Hours,Hours,Hours,34.4,0.0,0.19999999999999574,0.0,0.5847953216374213
 2026-10-01,CES0500000002,Average Weekly Hours,Hours,Hours,34.4,0.0,0.19999999999999574,0.0,0.5847953216374213
+2026-11-01,CES0500000002,Average Weekly Hours,Hours,Hours,34.4,0.0,0.10000000000000142,0.0,0.291545189504383
 2017-01-01,LNS12000000,Civilian Employment,Employment,Thousands of persons,152152.0,,,,
 2017-02-01,LNS12000000,Civilian Employment,Employment,Thousands of persons,152480.0,328.0,,0.21557389978441588,
 2017-03-01,LNS12000000,Civilian Employment,Employment,Thousands of persons,153065.0,585.0,,0.38365687303252294,
@@ -352,6 +354,7 @@ date,series_id,indicator,category,unit,value,monthly_change,year_over_year_chang
 2026-08-01,LNS12000000,Civilian Employment,Employment,Thousands of persons,162746.0,569.0,-394.0,0.35085123044573674,-0.24151035920069175
 2026-09-01,LNS12000000,Civilian Employment,Employment,Thousands of persons,163152.0,406.0,-218.0,0.2494684969215788,-0.13343943196425512
 2026-10-01,LNS12000000,Civilian Employment,Employment,Thousands of persons,163615.0,463.0,-41.0,0.28378444640579925,-0.025052549249648948
+2026-11-01,LNS12000000,Civilian Employment,Employment,Thousands of persons,163637.0,22.0,-123.0,0.013446199920541524,-0.07510991695163227
 2017-01-01,LNS11000000,Civilian Labor Force,Labor Force,Thousands of persons,159620.0,,,,
 2017-02-01,LNS11000000,Civilian Labor Force,Labor Force,Thousands of persons,159859.0,239.0,,0.14973061019922795,
 2017-03-01,LNS11000000,Civilian Labor Force,Labor Force,Thousands of persons,160137.0,278.0,,0.17390325224104775,
@@ -469,6 +472,7 @@ date,series_id,indicator,category,unit,value,monthly_change,year_over_year_chang
 2026-08-01,LNS11000000,Civilian Labor Force,Labor Force,Thousands of persons,169777.0,683.0,-635.0,0.40391734774740673,-0.3726263408680097
 2026-09-01,LNS11000000,Civilian Labor Force,Labor Force,Thousands of persons,170262.0,485.0,-488.0,0.28566884795937497,-0.28579795021962395
 2026-10-01,LNS11000000,Civilian Labor Force,Labor Force,Thousands of persons,170683.0,421.0,-578.0,0.24726597831576935,-0.33749656956341134
+2026-11-01,LNS11000000,Civilian Labor Force,Labor Force,Thousands of persons,170505.0,-178.0,-1036.0,-0.10428689441830397,-0.6039372511527863
 2017-01-01,LNS13000000,Civilian Unemployment,Unemployment,Thousands of persons,7468.0,,,,
 2017-02-01,LNS13000000,Civilian Unemployment,Unemployment,Thousands of persons,7379.0,-89.0,,-1.1917514729512635,
 2017-03-01,LNS13000000,Civilian Unemployment,Unemployment,Thousands of persons,7073.0,-306.0,,-4.14690337444098,
@@ -586,6 +590,7 @@ date,series_id,indicator,category,unit,value,monthly_change,year_over_year_chang
 2026-08-01,LNS13000000,Civilian Unemployment,Unemployment,Thousands of persons,7031.0,115.0,-241.0,1.662810873337195,-3.314081408140812
 2026-09-01,LNS13000000,Civilian Unemployment,Unemployment,Thousands of persons,7109.0,78.0,-271.0,1.1093727776987583,-3.672086720867207
 2026-10-01,LNS13000000,Civilian Unemployment,Unemployment,Thousands of persons,7068.0,-41.0,-537.0,-0.5767337178224752,-7.061143984220908
+2026-11-01,LNS13000000,Civilian Unemployment,Unemployment,Thousands of persons,6868.0,-200.0,-913.0,-2.8296547821165863,-11.733710320010282
 2017-01-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,145628.0,,,,
 2017-02-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,145846.0,218.0,,0.14969648693932136,
 2017-03-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,145970.0,124.0,,0.08502118673121561,
@@ -702,8 +707,9 @@ date,series_id,indicator,category,unit,value,monthly_change,year_over_year_chang
 2026-06-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,158892.0,31.0,414.0,0.01951391468013597,0.2612349979177031
 2026-07-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,158882.0,-10.0,340.0,-0.0062935830627108835,0.21445421402530584
 2026-08-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,159068.0,186.0,596.0,0.1170680127390078,0.3760916755010335
-2026-09-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,159128.0,60.0,580.0,0.03771971735357926,0.3658198148194902
-2026-10-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,159293.0,165.0,885.0,0.1036901111055144,0.5586839048532966
+2026-09-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,159071.0,3.0,523.0,0.001885985867677853,0.3298685571561988
+2026-10-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,159215.0,144.0,807.0,0.09052561434830242,0.5094439674763862
+2026-11-01,CES0000000001,Total Nonfarm Employment,Employment,Thousands of persons,159209.0,-6.0,760.0,-0.003768489149891252,0.4796496033423914
 2017-01-01,LNS14000000,Unemployment Rate,Unemployment,Percent,4.7,,,,
 2017-02-01,LNS14000000,Unemployment Rate,Unemployment,Percent,4.6,-0.10000000000000053,,-2.1276595744680993,
 2017-03-01,LNS14000000,Unemployment Rate,Unemployment,Percent,4.4,-0.1999999999999993,,-4.347826086956507,
@@ -821,3 +827,4 @@ date,series_id,indicator,category,unit,value,monthly_change,year_over_year_chang
 2026-08-01,LNS14000000,Unemployment Rate,Unemployment,Percent,4.1,0.0,-0.20000000000000018,0.0,-4.651162790697683
 2026-09-01,LNS14000000,Unemployment Rate,Unemployment,Percent,4.2,0.10000000000000053,-0.09999999999999964,2.4390243902439046,-2.3255813953488302
 2026-10-01,LNS14000000,Unemployment Rate,Unemployment,Percent,4.1,-0.10000000000000053,-0.3000000000000007,-2.3809523809523947,-6.818181818181834
+2026-11-01,LNS14000000,Unemployment Rate,Unemployment,Percent,4.0,-0.09999999999999964,-0.5,-2.4390243902438935,-11.111111111111116
